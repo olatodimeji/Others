@@ -1,0 +1,70 @@
+Step 1: Install your tools
+1. Install VS Code from code.visualstudio.com.
+2. Install Node.js (LTS version) from nodejs.org.
+3. Install Git from git-scm.com.
+4. Check in a terminal (VS Code: Terminal → New Terminal):
+¬¬
+node -v
+git --version
+¬¬
+
+Step 2: Create the project
+¬¬
+mkdir grace-store
+cd grace-store
+code .
+¬¬
+Create these files inside the folder: index.html, style.css, script.js, products.json.
+
+Step 3: Add your products (products.json)
+Put your photos in an images/ folder.
+
+Step 4: The page (index.html)
+
+Step 5: Styling (style.css)
+
+Step 6: Behaviour (script.js)
+This gives you a working grid and a cart counter. Real multi-item checkout is the next learning step (see the end).
+
+Step 7: Run it locally
+Because the page loads products.json, you need a local server (double-clicking the file won't work). In the VS Code terminal:
+¬¬
+npx serve
+¬¬
+
+Step 8: Put it on GitHub
+1. Create a free account at github.com and make a new empty repository.
+2. In your terminal:
+¬¬
+git init
+git add .
+git commit -m "First version"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/grace-store.git
+git push -u origin main
+¬¬
+
+Step 9: Deploy to the cloud
+1. Sign up at netlify.com (or Cloudflare Pages or Vercel) with your GitHub account.
+2. Choose "Add new site" → "Import from Git" → select your repo.
+3. Leave the build command empty and set the publish directory to .
+4. Click Deploy. You'll get a live URL within a minute, and every git push updates the site automatically.
+
+Step 10: Custom domain
+Buy a .co.uk domain from a registrar such as Namecheap, Cloudflare or 123-reg, then add it in Netlify's "Domain settings" and follow the DNS instructions.
+
+Taking payments
+>>Easiest: create products in Stripe, generate a Payment Link for each, and paste the link into payLink. The "Add to cart" button becomes "Buy now" and sends the customer to Stripe's hosted checkout.
+>>Proper cart with multiple items: learn Stripe Checkout Sessions, which need a small backend (Netlify Functions or Next.js).
+>>Easiest full cart: a drop-in service like Snipcart or Shopify's "Buy Button".
+
+UK things to check before selling
+>>You need privacy, refund, shipping and terms pages, as your reference site has. UK consumer law gives customers a 14-day cancellation right for most online purchases.
+>>Selling food usually means registering as a food business with your local council.
+>>Selling medicines (like heartburn remedies) has extra rules. Check the MHRA and General Sale List requirements first.
+>>Use your own product photos, or have permission to use them, since many retailers' images are copyrighted.
+
+Where to go next
+>>Once this feels comfortable, learn JavaScript basics, then React or Next.js and a proper backend or database (Supabase is beginner-friendly). That's the path to search, user accounts and a full cart.
+>>I can also build the complete starter project for you as a ready-to-run folder, or walk through Stripe Payment Links in detail. Which would be more useful?
+
