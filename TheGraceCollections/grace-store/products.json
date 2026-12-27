@@ -1,18 +1,25 @@
-[
-  {
-    "id": 1,
-    "name": "30 Piece Gold & White Cutlery Set",
-    "price": 18.90,
-    "image": "images/cutlery-gold.jpg",
-    "soldOut": false,
-    "payLink": "https://buy.stripe.com/your-link-here"
-  },
-  {
-    "id": 2,
-    "name": "Hellmann's Real Mayonnaise 750ml",
-    "price": 4.20,
-    "image": "images/mayo.jpg",
-    "soldOut": true,
-    "payLink": ""
-  }
-]
+{
+  "products": [
+    {
+      "name": "30 Piece Gold & White Cutlery Set",
+      "price": 18.9,
+      "image": "images/cutlery-gold.jpg",
+      "soldOut": false,
+      "payLink": "https://buy.stripe.com/your-link-here"
+    },
+    {
+      "name": "Hellmann's Real Mayonnaise 750ml",
+      "price": 4.2,
+      "image": "images/mayo.jpg",
+      "soldOut": true,
+      "payLink": ""
+    },
+    {
+      "soldOut": false,
+      "image": "/images/mitchum.jpg",
+      "name": "100ml Mitchum Women Unscented Roll-On Antiperspirant 48Hr Protection 6-12 Pack",
+      "price": 19.9,
+      "description": "Pure Fresh Roll On: Mitchum Woman Triple Odour Defence Pure Fresh 48HR Protection\nAnti-Perspirant & Deodorant Roll On 100ml, expertly formulated for ultra-powerful 48\nhour sweat + odour control, so you can feel your most confident.\n \n\nFeatures:\n- Triple Odour Defence Technology\n- Ultra Powerful 48 Hour Sweat & Odour Control\n- Dermatologist Tested\n- Alcohol Free"
+    }
+  ]
+}
