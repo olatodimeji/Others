@@ -11,3 +11,15 @@ button:disabled { background: #aaa; cursor: not-allowed; }
 .about { text-align: center; margin-top: 48px; }
 .card .desc { color: #555; font-size: 0.9rem; line-height: 1.5; margin: 6px 0; }
 .card .price { font-weight: bold; margin: 8px 0; }
+.card { display: flex; flex-direction: column; }
+.card h3 { font-size: 1.05rem; }
+.card .desc {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.card .price { font-weight: bold; margin-top: auto; }
