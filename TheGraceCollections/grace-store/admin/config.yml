@@ -12,6 +12,17 @@ collections:
   - name: shop
     label: Shop
     files:
+      - name: categories
+        label: Categories
+        file: "TheGraceCollections/grace-store/categories.json"
+        fields:
+          - label: Categories
+            name: categories
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string, hint: "Shown in the shop menu. Drag categories up or down to change the menu order." }
+
       - name: products
         label: Products
         file: "TheGraceCollections/grace-store/products.json"
@@ -22,6 +33,15 @@ collections:
             summary: "{{fields.name}}"
             fields:
               - { label: Name, name: name, widget: string }
+              - label: Category
+                name: category
+                widget: relation
+                collection: shop
+                file: categories
+                search_fields: ["categories.*.name"]
+                display_fields: ["categories.*.name"]
+                value_field: "categories.*.name"
+                required: false
               - { label: Description, name: description, widget: text, required: false, hint: "Short description shown under the product name" }
               - { label: Price (£), name: price, widget: number, value_type: float, min: 0 }
               - { label: Photo, name: image, widget: image }

@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "name": "Air Fryers & Deep Fryers"
+    },
+    {
+      "name": "Baby & Toddler"
+    },
+    {
+      "name": "Beverages"
+    },
+    {
+      "name": "Books & Stationery"
+    },
+    {
+      "name": "Confectionery"
+    },
+    {
+      "name": "Fashion"
+    },
+    {
+      "name": "Fragrance"
+    },
+    {
+      "name": "Gadgets"
+    },
+    {
+      "name": "Groceries"
+    },
+    {
+      "name": "Health & Beauty"
+    },
+    {
+      "name": "Health & Wellness"
+    },
+    {
+      "name": "Home & Living"
+    },
+    {
+      "name": "Homeware"
+    },
+    {
+      "name": "Pet"
+    },
+    {
+      "name": "Other"
+    }
+  ]
+}
