@@ -204,3 +204,28 @@ create policy "Admins update product images" on storage.objects
   for update to authenticated using (bucket_id = 'product-images' and public.is_admin());
 create policy "Admins delete product images" on storage.objects
   for delete to authenticated using (bucket_id = 'product-images' and public.is_admin());
+
+--public role given basic permission to read the tables
+
+-- Let the website's roles use the public schema
+grant usage on schema public to anon, authenticated, service_role;
+
+-- Anyone (visitors) can read the shop catalogue
+grant select on public.categories, public.products,
+                public.shipping_zones, public.shipping_rates
+  to anon, authenticated;
+
+-- Logged-in users: read their own profile and orders (the rules restrict which rows),
+-- edit name and phone only
+grant select on public.profiles, public.orders, public.order_items to authenticated;
+grant update (full_name, phone) on public.profiles to authenticated;
+
+-- Admins (also logged-in users) manage the shop; the rules block everyone else
+grant insert, update, delete on public.categories, public.products,
+                                public.shipping_zones, public.shipping_rates
+  to authenticated;
+grant update on public.orders to authenticated;
+
+-- The secure server functions (used later for checkout) need full access
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
