@@ -11,7 +11,7 @@ update public.profiles
 set is_admin = true
 where id in (
   select id from auth.users
-  where email in ('first@example.com', 'second@example.com')
+  where email in ('ogunyinkaoladimeji@yahoo.com', 'thegracecollectionsbydg@gmail.com')
 );
 ¬¬
 Check it in Table Editor → profiles: both rows should show is_admin as true.
