@@ -1,6 +1,8 @@
 1. Create an account at supabase.com (sign in with GitHub for simplicity).
-2. New project. Name it grace-collections. Create a strong database password and save it in a password manager, because Supabase can't show it again. For the region, choose London (West EU), which suits UK data protection. Wait a minute or two while it sets up.
-3. Run the script. In the left menu open SQL Editor → New query, open supabase-schema.sql in VS Code, copy everything, paste it in, and click Run. You should see "Success. No rows returned". If you get an error, send me a screenshot.
+2. New project. Name it grace-collections. Create a strong database password and save it in a password manager, because Supabase can't show it again.
+For the region, choose London (West EU), which suits UK data protection. Wait a minute or two while it sets up.
+3. Run the script. In the left menu open SQL Editor → New query, open supabase-schema.sql in VS Code, copy everything, paste it in, and click Run. You should see "Success. No rows returned".
+If you get an error, send me a screenshot.
 4. Check the tables. Open Table Editor. You should see categories, products, profiles, shipping_zones, shipping_rates, orders and order_items. Open Storage and you should see a product-images bucket.
 5. Create the two admin logins. Go to Authentication → Users → Add user, enter an email and password for each of you, and tick "Auto confirm user". Then in the SQL Editor run this, with your two real emails:
 sql
